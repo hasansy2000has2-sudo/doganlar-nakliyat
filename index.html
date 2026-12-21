@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <meta name="description" content="Doganlar Nakliyat; evden eve, ofis ve şehirlerarası nakliyat hizmetleri." />
+    <title>Doğanlar Nakliyat | Güvenli Taşımacılık</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="Doğanlar Nakliyat ana sayfa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M9 29h30l-4 8H13l-4-8Z"/><path d="M14 29V17l9-7h9l7 7v12"/><path d="M15 21h22M19 10v11"/><circle cx="18" cy="38" r="4"/><circle cx="34" cy="38" r="4"/></svg>
+          </span>
+          <span><strong>DOĞANLAR</strong><small>NAKLİYAT</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-label="Menüyü aç" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" aria-label="Ana menü">
+          <a class="active" href="#top">Ana Sayfa</a>
+          <a href="#hizmetler">Hizmetler</a>
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+        <a class="nav-phone" href="tel:+905551112233">
+          <span class="phone-icon" aria-hidden="true">☎</span>
+          <span><small>7/24 Bizi Arayın</small><strong>0555 111 22 33</strong></span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow"><span></span> Güvenli ve ekonomik taşımacılık</div>
+            <h1>Eşyanız Bizimle<br/><em>Güvende</em></h1>
+            <p>Evden eve, ofisten ofise ve şehirlerarası nakliyatta deneyimli ekibimizle eşyalarınızı güvenle yeni adresinize taşıyoruz.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#teklif">Ücretsiz Teklif Al <span>→</span></a>
+              <a class="button button-ghost" href="tel:+905551112233"><span class="play">☎</span> Hemen Ara</a>
+            </div>
+          </div>
+
+          <aside class="quote-card" id="teklif">
+            <h2>Hızlı Teklif Alın</h2>
+            <p>Bilgilerinizi bırakın, sizi hemen arayalım.</p>
+            <form id="quote-form">
+              <label>
+                <span>Adınız Soyadınız</span>
+                <input type="text" name="name" placeholder="Adınızı yazın" required />
+              </label>
+              <label>
+                <span>Telefon Numaranız</span>
+                <input type="tel" name="phone" placeholder="05XX XXX XX XX" required />
+              </label>
+              <div class="field-row">
+                <label>
+                  <span>Nereden?</span>
+                  <input type="text" name="from" placeholder="Şehir / İlçe" required />
+                </label>
+                <label>
+                  <span>Nereye?</span>
+                  <input type="text" name="to" placeholder="Şehir / İlçe" required />
+                </label>
+              </div>
+              <button class="button button-primary form-button" type="submit">Teklif İste <span>→</span></button>
+              <div class="form-result" role="status"></div>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Öne çıkan özellikler">
+        <div class="container trust-grid">
+          <div><span class="trust-icon">✓</span><p><strong>%100 Güvenli</strong><small>Sigortalı taşıma</small></p></div>
+          <div><span class="trust-icon">♧</span><p><strong>Profesyonel Ekip</strong><small>Uzman nakliye personeli</small></p></div>
+          <div><span class="trust-icon">◷</span><p><strong>Zamanında Teslimat</strong><small>Planlı ve hızlı hizmet</small></p></div>
+          <div><span class="trust-icon">▦</span><p><strong>Uygun Fiyat</strong><small>Şeffaf fiyatlandırma</small></p></div>
+        </div>
+      </section>
+
+      <section class="services section" id="hizmetler">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="kicker">Hizmetlerimiz</span><h2>İhtiyacınıza uygun <em>nakliye çözümleri</em></h2></div>
+            <p>Her taşınma türü için titizlikle planlanmış, güvenli ve kesintisiz hizmet sunuyoruz.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-image home"></div>
+              <div class="service-body"><span>01</span><h3>Evden Eve Nakliyat</h3><p>Mobilyadan elektronik eşyalara kadar bütün ev eşyalarınızı özenle taşıyoruz.</p><a href="#teklif">Detaylı bilgi <b>→</b></a></div>
+            </article>
+            <article class="service-card">
+              <div class="service-image office"></div>
+              <div class="service-body"><span>02</span><h3>Ofis Nakliyat</h3><p>İş akışınızı aksatmadan ekipman ve dosyalarınızı güvenle yeni adresine taşıyoruz.</p><a href="#teklif">Detaylı bilgi <b>→</b></a></div>
+            </article>
+            <article class="service-card">
+              <div class="service-image intercity"></div>
+              <div class="service-body"><span>03</span><h3>Şehirlerarası Nakliyat</h3><p>Türkiye'nin dört bir yanına planlı, sigortalı ve zamanında nakliye hizmeti.</p><a href="#teklif">Detaylı bilgi <b>→</b></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="hakkimizda">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1600518464441-9306b7d8c3e1?auto=format&fit=crop&w=900&q=85" alt="Nakliyat ekipmanlarını hazırlayan profesyonel ekip" />
+            <div class="experience"><strong>15+</strong><span>Yıllık<br/>Deneyim</span></div>
+          </div>
+          <div class="about-content">
+            <span class="kicker">Hakkımızda</span>
+            <h2>Eşyanızın <em>Her Detayı</em><br/>Bizim İçin Önemli</h2>
+            <p>Doğanlar Nakliyat olarak taşınma sürecini sizin için zahmetsiz hale getiriyoruz. Deneyimli ekibimiz, modern araçlarımız ve özenli paketleme hizmetimizle yeni adresinizde aynı güveni hissettiriyoruz.</p>
+            <ul>
+              <li><span>✓</span> Profesyonel paketleme ve ambalajlama</li>
+              <li><span>✓</span> Sigortalı ve hasarsız taşıma garantisi</li>
+              <li><span>✓</span> Montaj ve demontaj desteği</li>
+            </ul>
+            <a class="button button-primary" href="#iletisim">Bizi Tanıyın <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="iletisim">
+        <div class="container cta-grid">
+          <div><span class="kicker">Taşınmaya hazır mısınız?</span><h2>Ücretsiz keşif ve teklif için<br/>hemen iletişime geçin</h2></div>
+          <a class="cta-phone" href="tel:+905551112233"><span>☎</span><div><small>Hemen arayın</small><strong>0555 111 22 33</strong></div></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M9 29h30l-4 8H13l-4-8Z"/><path d="M14 29V17l9-7h9l7 7v12"/><path d="M15 21h22M19 10v11"/><circle cx="18" cy="38" r="4"/><circle cx="34" cy="38" r="4"/></svg></span>
+          <span><strong>DOĞANLAR</strong><small>NAKLİYAT</small></span>
+        </a>
+        <p>Güvenli, hızlı ve profesyonel nakliye hizmetleri.</p>
+        <small>© 2026 Doğanlar Nakliyat</small>
+      </div>
+    </footer>
+    <a class="whatsapp" href="https://wa.me/905551112233" aria-label="WhatsApp üzerinden iletişim" target="_blank" rel="noopener">●</a>
+    <script src="script.js"></script>
+  </body>
+</html>
